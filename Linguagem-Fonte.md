@@ -16,3 +16,19 @@ Para que o trabalho de construção da primeira versão do compilador consiga ex
 * As strings serão delimitadas com aspas (exemplo: “compiladores”);
 * As variáveis poderão ser declaradas em qualquer local do código;
 * A linha/comando será sempre finalizada por ponto e vírgula (exemplo: a<-1;).
+
+## EXEMPLOS
+
+### Exemplo 1:
+Código:  
+**exibe** "Ola Mundo!";
+
+Tela:  
+Ola Mundo!
+
+### Exemplo 2:
+Código:  
+**exibe** 2;
+
+Tela:  
+2
