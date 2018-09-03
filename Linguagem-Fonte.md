@@ -177,7 +177,7 @@ Tela:
 4  
 
 ### Exemplo 17:  
-Código: 
+Código:  
 **numero** soma<-0, valor<-0, cont <-0, a<-0;  
   
 **enquanto** (a=0)  
