@@ -43,7 +43,49 @@ Tela:
 ### Exemplo 4:
 Código:  
 **numero** a<-2;  
-**exibe** 2+3;
+**exibe** a+3;
 
 Tela:  
 5
+
+### Exemplo 5:
+Código:  
+**numero** a<- -1--2+-3++4-+5;  
+**exibe** a;
+
+Tela:  
+-3
+
+### Exemplo 6:
+Código:  
+**numero** a<- (2 + 3) * 4;  
+**exibe** a;
+
+Tela:  
+20
+
+### Exemplo 7:
+Código:  
+**numero** y <- 0;  
+**numero** x <- 1;  
+**numero** a <- x + y * 2;  
+**exibe** a;  
+
+Tela:  
+1
+
+### Exemplo 8:
+Código:  
+**numero** y <- 2;  
+**numero** x <- 1;  
+**numero** z <- 5;   
+**numero** a <- (x + 0) * y * 1 + z/1;  
+**exibe** a;  
+
+Tela:  
+7
+
+### Exemplo 9:
+Código:  
+**numero** a;  
+**le** a;
