@@ -176,7 +176,7 @@ Tela:
 1.5 2.5 3  
 4  
 
-### Exemplo 17:
+### Exemplo 17:  
 Código: 
 **numero** soma<-0, valor<-0, cont <-0, a<-0;  
   
