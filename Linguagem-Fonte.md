@@ -1,4 +1,4 @@
-# ESPECIFICAÇÃO DA LINGUAGEM FONTE
+## Especificação 
 
 Para que o trabalho de construção da primeira versão do compilador consiga explorar uma boa variedade de situações interessantes e cumpra os objetivos da disciplina, a linguagem fonte deverá possuir os seguintes elementos:
 
