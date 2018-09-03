@@ -9,7 +9,7 @@ Para que o trabalho de construção da primeira versão do compilador consiga ex
 5.  Expressões no formato infixo, com parênteses balanceados, e operadores: Serão aceitos multiplicativos (* e /), aditivos (+ e -), relacional (=), lógico (disjunção = ou), e concatenação de strings (&). Os operadores aritméticos, relacionais e lógicos podem ser misturados na mesma expressão usando o LIKE C (zero para falso e qualquer valor diferente de zero para verdadeiro).
 6.  Haverá curto circuito na utilização da disjunção ou.
 7.  Comando condicional: Será admitida a expressão SE, com seu fim sinalizado por FIM-SE (exemplo: se (a=5)     fim-se)
-8.  Comando de repetição: Será admitida a expressão ENQUANTO, com seu fim sinalizado por FIM-ENQUANTO (exemplo: enquanto(a=5)     fim-enquanto)1
+8.  Comando de repetição: Será admitida a expressão ENQUANTO, com seu fim sinalizado por FIM-ENQUANTO (exemplo: enquanto(a=5)     fim-enquanto)
 9.  Outras especificações da linguagem:
 * A linguagem não é case-sensitive, sendo assim, aceita expressões em maiúsculo e minúsculo;
 * Todas as variáveis deverão começar com letras (exemplo: nome);
@@ -89,3 +89,127 @@ Tela:
 Código:  
 **numero** a;  
 **le** a;
+
+### Exemplo 10:
+Código:  
+**numero** a;  
+**le** a;  
+**exibe** a;
+
+Tela:  
+2  
+2
+
+### Exemplo 11:
+Código:  
+**numero** a<-2;  
+**numero** b<-3.5;  
+**numero** c<-a+b;    
+**exibe** c;
+
+Tela:  
+5.5
+
+### Exemplo 12:
+Código:  
+**palavra** a<-"Teste";  
+**palavra** b<-"Concatenar";     
+**exibe** a&b;
+
+Tela:  
+TesteConcatenar
+
+### Exemplo 13:
+Código:  
+**se** (2=2)  
+   **exibe**  "Igual!!";
+  
+Tela:  
+Igual!!
+
+### Exemplo 14:
+Código:  
+**numero** a<-2;  
+**se** (a=2)  
+   **exibe**  "Igual!!";
+  
+Tela:  
+Igual!!
+
+### Exemplo 15:
+Código:  
+**numero** i<-0;  
+**numero** a<-2;  
+  
+**enquanto** (a=5)   
+   **exibe**  i, " ";  
+   i<-i+1;  
+  
+**se**(i=10)  
+   	 a<-0;  
+**fim-enquanto**  
+  
+
+Tela:  
+0 1 2 3 4 5 6 7 8 9 
+
+### Exemplo 16:
+Código:  
+**numero** a<-0;  
+**numero** b<-0;  
+**numero** c<-0;
+  
+**enquanto** (c=0) 
+    
+   **le**  a,b,c;  
+   a<-a+b;  
+  
+**exibe** a    
+    
+**fim-enquanto**  
+  
+Tela:  
+1 2 0  
+3  
+2 -2 0  
+0  
+1.5 2.5 3  
+4  
+
+### Exemplo 16:
+Código: 
+**numero** soma<-0, valor<-0, cont <-0, a<-0;  
+  
+**enquanto** (a=0)  
+  
+   **exibe** "Digite um valor: ";  
+   **le**  valor;  
+  
+   soma <- soma + valor;  
+   cont <- cont + 1;  
+  
+   **exibe** "Digite: 0 para continuar ou 1 para terminar: ";  
+   **le**  a;  
+  
+**fim-enquanto**
+  
+   **exibe** "Media:", soma/cont;  
+  
+Tela:  
+Digite um valor:  
+2  
+Digite: 0 para continuar ou 1 para terminar:  
+0  
+Digite um valor:  
+1  
+Digite: 0 para continuar ou 1 para terminar:  
+0  
+Digite um valor:  
+3  
+Digite: 0 para continuar ou 1 para terminar:  
+0  
+Digite um valor:  
+9.5  
+Digite: 0 para continuar ou 1 para terminar:  
+1  
+Media: 3.875  
