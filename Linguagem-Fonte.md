@@ -11,7 +11,7 @@ Para que o trabalho de construção da primeira versão do compilador consiga ex
 7.  Comando condicional: Será admitida a expressão SE, com seu fim sinalizado por FIM-SE (exemplo: se (a=5)     fim-se)
 8.  Comando de repetição: Será admitida a expressão ENQUANTO, com seu fim sinalizado por FIM-ENQUANTO (exemplo: enquanto(a=5)     fim-enquanto)1
 9.  Outras especificações da linguagem:
-             *  A linguagem não é case-sensitive, sendo assim, aceita expressões em maiúsculo e minúsculo;
+* A linguagem não é case-sensitive, sendo assim, aceita expressões em maiúsculo e minúsculo;
 ·                	Todas as variáveis deverão começar com letras (exemplo: nome);
 ·                	As strings serão delimitadas com aspas (exemplo: “compiladores”) ;
 ·                	As variáveis poderão ser declaradas em qualquer local do código;
