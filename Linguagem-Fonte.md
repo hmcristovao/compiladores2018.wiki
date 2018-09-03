@@ -17,7 +17,7 @@ Para que o trabalho de construção da primeira versão do compilador consiga ex
 * As variáveis poderão ser declaradas em qualquer local do código;
 * A linha/comando será sempre finalizada por ponto e vírgula (exemplo: a<-1;).
 
-## EXEMPLOS
+## Exemplos
 
 ### Exemplo 1:
 Código:  
