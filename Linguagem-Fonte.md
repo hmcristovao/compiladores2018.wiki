@@ -32,3 +32,18 @@ Código:
 
 Tela:  
 2
+
+### Exemplo 3:
+Código:  
+**exibe** 2+3;
+
+Tela:  
+5
+
+### Exemplo 4:
+Código:  
+**numero** a<-2;  
+**exibe** 2+3;
+
+Tela:  
+5
