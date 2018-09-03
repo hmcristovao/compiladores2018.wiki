@@ -8,7 +8,7 @@ Para que o trabalho de construção da primeira versão do compilador consiga ex
 4.  Comando de leitura de dados: Para a leitura será utilizado o comando LE (exemplo: le a).
 5.  Expressões no formato infixo, com parênteses balanceados, e operadores: Serão aceitos multiplicativos (* e /), aditivos (+ e -), relacional (=), lógico (disjunção = ou), e concatenação de strings (&). Os operadores aritméticos, relacionais e lógicos podem ser misturados na mesma expressão usando o LIKE C (zero para falso e qualquer valor diferente de zero para verdadeiro).
 6.  Haverá curto circuito na utilização da disjunção ou.
-7.  Comando condicional: Será admitida a expressão SE, com seu fim sinalizado por FIM-SE (exemplo: se (a=5)     fim-se)1
+7.  Comando condicional: Será admitida a expressão SE, com seu fim sinalizado por FIM-SE (exemplo: se (a=5)     fim-se)
 8.  Comando de repetição: Será admitida a expressão ENQUANTO, com seu fim sinalizado por FIM-ENQUANTO (exemplo: enquanto(a=5)     fim-enquanto)1
 9.  Outras especificações da linguagem:
 ·                	A linguagem não é case-sensitive, sendo assim, aceita expressões em maiúsculo e minúsculo;
